@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'lunch-recipes-v1';
+const CACHE_NAME = 'lunch-recipes-v2';
 const APP_FILES = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './bg.jpg',
