@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "LUNCH RECIPES",
-  "short_name": "Обед",
-  "description": "Рецепты обедов",
+  "name": "DINNER RECIPES",
+  "short_name": "Ужин",
+  "description": "Рецепты ужинов",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
