@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'lunch-recipes-v2';
+const CACHE_NAME = 'dinner-recipes-v1';
 const APP_FILES = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './bg.jpg',
@@ -25,7 +25,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => Promise.all(
-      keys.filter(key => key.startsWith('lunch-recipes-') && key !== CACHE_NAME)
+      keys.filter(key => key.startsWith('dinner-recipes-') && key !== CACHE_NAME)
         .map(key => caches.delete(key))
     )).then(() => self.clients.claim())
   );
