@@ -1,8 +1,8 @@
 'use strict';
 
 const STORAGE_KEYS = {
-  folders: 'lunch.folders',
-  recipes: 'lunch.recipes'
+  folders: 'dinner.folders',
+  recipes: 'dinner.recipes'
 };
 
 const $ = (id) => document.getElementById(id);
